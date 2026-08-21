@@ -1,4 +1,3 @@
-import { Footer } from "@/components/common/footer";
 import { Header } from "@/components/common/header";
 import { Card } from "@/components/ui/card";
 
