@@ -1,0 +1,45 @@
+.nav-link {
+  position: relative;
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 12px;
+  color: #4b5563;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Animated background */
+.nav-link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #111827;
+  border-radius: inherit;
+  transform: scale(0.8);
+  opacity: 0;
+  transition: all 0.3s ease;
+  z-index: -1;
+}
+
+/* Hover */
+.nav-link:hover::before {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.nav-link:hover {
+  color: #fff;
+}
+
+/* Active page */
+.nav-link.active {
+  color: #fff;
+}
+
+.nav-link.active::before {
+  transform: scale(1);
+  opacity: 1;
+}
